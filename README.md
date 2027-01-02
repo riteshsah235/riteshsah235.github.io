@@ -134,6 +134,6 @@ The layout takes its structure from [rmoon.me](https://rmoon.me/): a dark page, 
 
 <div align="center">
 
-© 2026 Ritesh Sah. All rights reserved.
+© 2027 Ritesh Sah. All rights reserved.
 
 </div>

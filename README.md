@@ -35,6 +35,9 @@ The page presents an "About" dossier, live project demos with animated previews,
 | **CS Arena** | Play-and-learn computer science quiz game with explained questions and timed 1v1 duels | [Open](https://cs-arena-kz30.onrender.com/) | [cs-arena](https://github.com/riteshsah235/cs-arena) |
 | **Bomb Tag** | Real-time multiplayer party game for 2 to 8 friends with room invites | [Open](https://bomb-tag-arena.onrender.com/) | [bomb-tag-arena](https://github.com/riteshsah235/bomb-tag-arena) |
 | **NexusLife** | AI assistant that reads email and prepares action cards for review | [Open](https://nexuslife-dg8a.onrender.com/) | Private repository |
+| **Repo2Prod** | Turns a GitHub repo into tested code: refactor, golden tests, Dockerfile, CI and a pull request | [Open](https://repo2prod.onrender.com/) | [Repo2Prod](https://github.com/riteshsah235/Repo2Prod) |
+| **Vesply** | Deploy platform for student developers: push a repo, get a live HTTPS link in about a minute | [Open](https://vesply.3.24.23.4.sslip.io/) | Private repository |
+| **quick_guide** | A working guide to the IITM BS diploma: every course mapped week by week | [Open](https://quick-guide.onrender.com/) | Private repository |
 
 The demos run on free hosting, so the first request after a quiet period can take a little while to wake up.
 
@@ -52,7 +55,10 @@ The demos run on free hosting, so the first request after a quiet period can tak
 │       ├── profile.jpg            # GitHub profile photo, rendered as the halftone portrait in About
 │       ├── cs-arena.jpg           # "Demo capture" screenshots shown on card hover
 │       ├── bomb-tag.jpg
-│       └── nexuslife.jpg
+│       ├── nexuslife.jpg
+│       ├── repo2prod.jpg
+│       ├── vesply.jpg
+│       └── quick-guide.jpg
 ├── data/
 │   └── contrib.json               # Contribution graph data (generated, do not edit by hand)
 ├── scripts/
